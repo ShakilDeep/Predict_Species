@@ -1,0 +1,6 @@
+streamlit==1.32.0
+Pillow==10.2.0
+python-dotenv==1.0.1
+groq==0.4.2
+httpx>=0.23.0,<1.0.0
+anyio>=3.5.0,<4.0.0
