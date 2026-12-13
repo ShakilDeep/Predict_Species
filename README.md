@@ -1,6 +1,16 @@
-🌟 Innovating Species Recognition: A Solo Developer's Journey 🌟
-Excited to showcase my latest creation: a sophisticated Species Description Analyzer that I independently developed from concept to deployment. This passion project combines my expertise in Python programming with my interest in natural sciences, resulting in a powerful tool that bridges technology and nature.
+# Species Details Analyzer
 
-Built using Python, Streamlit, and integrated with the Groq API, this application demonstrates my ability to create complex, production-ready solutions. The standout feature is its bilingual capability, generating detailed descriptions in both English and Bangla, making it accessible to a broader audience while showcasing my commitment to inclusive technology.
-What makes this project unique is its dual-purpose functionality - accurately analyzing both flora and fauna through image recognition. I implemented custom UI elements, including specialized Bangla typography, ensuring a polished user experience. The application processes uploaded images and generates comprehensive species information, demonstrating my skills in full-stack development, API integration, and user interface design.
-This project exemplifies my dedication to creating meaningful technology that serves educational and scientific purposes while highlighting my technical versatility.
+A Streamlit app that describes a species from a picture or input, in English and Bangla.
+
+## How it works
+
+- Interface: Streamlit (`app.py`)
+- Descriptions come from a model served by the Groq API
+- You need your own Groq API key, set as `GROQ_API_KEY` in a `.env` file that you do not commit
+
+## Run it
+
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
